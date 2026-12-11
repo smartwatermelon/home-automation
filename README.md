@@ -1,45 +1,13 @@
-# repo-template
+# Home automation
 
-Template repository for new `smartwatermelon` repos. Created via:
+A public engineering record of a migration from Alexa to Home Assistant, Apple Home, and Siri. The running home remains the source of truth. This repository is not a complete configuration export, deployment system, or backup.
 
-```bash
-gh repo create <name> --template smartwatermelon/repo-template
-```
+- [Architecture and integrations](docs/architecture.md)
+- [Migration status and change history](docs/migration-status.md)
+- [Routine requirements](docs/routines.md)
+- [Public data and backup policy](docs/data-policy.md)
+- [Configuration and source import plan](docs/import-plan.md)
 
-or, preferably, the wrapper script in `smartwatermelon/github-workflows` that also handles the
-one repo-setting this template can't seed:
+Existing Alexa functionality stays in place until each replacement is tested. Infrastructure changes are paused while the project record is assembled.
 
-```bash
-new-smartwatermelon-repo.sh <name>
-```
-
-## What this template gives you
-
-- `.github/workflows/dependabot-auto-merge.yml` — auto-approves and merges patch/minor
-  Dependabot PRs once CI passes.
-- `.github/dependabot.yml` — weekly GitHub Actions dependency bumps.
-- `.github/CODEOWNERS` — requests review from `@twistedmelonman` on every PR, so
-  agent-opened PRs reach Andrew without a manual request.
-- `CLAUDE.md` — starter file for repo-specific Claude Code guidance.
-
-See `smartwatermelon/github-workflows`'s `README.md` for the full documentation on each
-reusable workflow, including versioning and security invariants.
-
-## Manual steps still required after creation
-
-GitHub gives no way to seed these from a template repo or a `gh repo create` call — they need
-one-time action per new repo:
-
-1. **`can_approve_pull_request_reviews`** — required for `dependabot-auto-merge.yml`'s approval
-   step to succeed. The `new-smartwatermelon-repo.sh` wrapper sets this automatically; if you
-   used a bare `gh repo create --template`, set it yourself:
-
-   ```bash
-   gh api -X PUT repos/smartwatermelon/<name>/actions/permissions/workflow \
-     -F can_approve_pull_request_reviews=true \
-     -f default_workflow_permissions=read
-   ```
-
-2. **Branch protection** (optional but recommended) — add
-   `standards-check / run-standards-check` as a required status check under
-   Settings → Branches. (`claude-review / run-review` is retired in W3.)
+Never publish credentials, API keys, backup keys, internal state, or unreviewed home-specific information. See the data policy before adding material.
