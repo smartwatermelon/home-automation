@@ -1,0 +1,17 @@
+# Dependabot: auto-PR bumps for GitHub Actions pins in .github/workflows/.
+# Primary target: the smartwatermelon/github-workflows reusable workflows
+# (see https://github.com/smartwatermelon/github-workflows/releases).
+# Secondary: any other actions/* or third-party actions used here.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "daily"
+    cooldown:
+      default-days: 3
+    commit-message:
+      prefix: "chore"
+    ignore:
+      # Interim (dev-env#229): our -vX.Y.Z tags let Dependabot propose an older tag.
+      - dependency-name: "smartwatermelon/github-workflows*"
