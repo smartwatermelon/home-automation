@@ -25,7 +25,8 @@
 - [x] Add a public-repository data policy and ignore rules for common sensitive files.
 - [x] Record source inventory and an explicit plan for later reviewed configuration and tool imports.
 - [x] Review every proposed file, run a secret scanner and checks for private identifiers, and verify the final diff.
-- [ ] Publish only reviewed changes and confirm the resulting branch and checks.
+- [x] Open the documentation PR and confirm its branch and initial checks.
+- [ ] Verify required checks on the final reviewed head and merge after explicit approval.
 
 ## Review focus
 

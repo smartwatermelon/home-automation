@@ -9,7 +9,7 @@ This is a sanitized project log. Dates record observations and actions, not a gu
 - Reloaded Bond after device changes. The owner confirmed that all three newly linked fans respond to speed controls in Apple Home. One fan light responds to Home on/off while the Bond app's control is reported not to work; the cause remains unknown.
 - Updated Home Assistant Core to a security-fixed release and verified the running version, configuration check, and integration startup.
 - Repaired two Synology backup destinations and enabled scheduled backups. A test backup completed to all selected destinations; copies read back from both NAS devices matched the local archive. A restore test has not been performed.
-- Updated HA-MCP and verified its running version after restart.
+- Verified HA-MCP 9.5.0 in Home Assistant Container. The live connector uses the Home Assistant-managed tunnel and its loopback endpoint. The older standalone tunnel deployment has no running container.
 - Checked a local Bluetooth adapter error: the fan integration uses a connected remote adapter. This did not include a physical control test; the separate pet fountain notification issue remains unresolved.
 - Prepared a detailed local Home inventory. Some bridge matches and renamed accessories are inferred; Apple Home scene and Shortcut dependencies are not fully exported.
 

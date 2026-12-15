@@ -13,6 +13,16 @@ Status: documentation snapshot, December 2026. This is a conceptual overview, no
 - **IFTTT and virtual controls** form parts of existing routines; replacing them requires tracing and testing the complete chain.
 - **Supporting MCP services** expose selected interfaces to an assistant. Source, permissions, deployments, and credentials are separate concerns.
 
+## Assistant access
+
+| Connector | Service runtime | Tunnel path |
+| --- | --- | --- |
+| Alexa MCP | A read-only MCP container on the home server | The same deployment runs the tunnel client. A separate local stdio registration remains available on the Mac. |
+| Home Assistant MCP | HA-MCP inside the Home Assistant Container | The Home Assistant-managed tunnel forwards to HA-MCP on loopback inside that container. |
+| HomeKit MCP | A signed, headless Mac Catalyst app in the authorized macOS user session | The home server tunnel forwards to the Mac’s authenticated HTTPS gateway, which reaches the app through a local stdio gateway. |
+
+The private connectivity runbook records deployment paths, connector registrations and recovery checks.
+
 ## HomeKit exposure
 
 The installation has several Home Assistant HomeKit bridges organized partly by entity type, plus standalone media accessories. Some bridge filters are broader than the intended final Apple Home inventory. Changing bridge identities or filters can affect rooms, scenes, automations, and Shortcuts.
@@ -23,4 +33,4 @@ The detailed home-specific inventory remains outside this public repository. It 
 
 ## Recovery
 
-Home Assistant has encrypted backups on more than one destination. Git history does not replace a full backup, its encryption key, container configuration, or a tested restore procedure. Do not publish backup archives or keys.
+Home Assistant has encrypted backups on more than one destination. Git history does not replace a full backup, its encryption key, container configuration, or a tested restore procedure. See the [backup policy and restore acceptance criteria](data-policy.md#restore-acceptance).
