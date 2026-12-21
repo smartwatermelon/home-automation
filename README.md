@@ -5,9 +5,10 @@ A public engineering record of a migration from Alexa to Home Assistant, Apple H
 - [Architecture and integrations](docs/architecture.md)
 - [Migration status and change history](docs/migration-status.md)
 - [Routine requirements](docs/routines.md)
+- [Apple Shortcuts authoring and MCP workflow](docs/shortcuts-authoring.md)
 - [Public data and backup policy](docs/data-policy.md)
 - [Configuration and source import plan](docs/import-plan.md)
 
-Existing Alexa functionality stays in place until each replacement is tested. Infrastructure changes are paused while the project record is assembled.
+The reversible Alexa-off trial is in progress. Retain fallback access until acceptance and the retirement decision are complete.
 
 Never publish credentials, API keys, backup keys, internal state, or unreviewed home-specific information. See the data policy before adding material.
