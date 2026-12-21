@@ -13,13 +13,23 @@ This is a sanitized project log. Dates record observations and actions, not a gu
 - Checked a local Bluetooth adapter error: the fan integration uses a connected remote adapter. This did not include a physical control test; the separate pet fountain notification issue remains unresolved.
 - Prepared a detailed local Home inventory. Some bridge matches and renamed accessories are inferred; Apple Home scene and Shortcut dependencies are not fully exported.
 
+## Migration checkpoint
+
+- Native Apple Home scenes and Home Assistant replaced tested lighting, cleaning, feeding, vehicle climate, bedtime, and work routines. Routine acceptance used saved scene actions, HA traces, and device or household confirmation where available.
+- Representative Apple Home lighting schedules and a Home Assistant speaker volume schedule ran with the HA Alexa Devices integration disabled. A reversible device-off trial began. Full Alexa retirement remains pending.
+- Manual Home and Away controls replaced the retained thermostat and notification settings. Legacy occupancy simulation and automatic Away Goodnight were intentionally retired. Vendor applet dependencies still require reconciliation.
+- Bedtime and work music were verified through Music Assistant. One-time HomePod alarms were accepted. A seasonal media routine was deferred by owner choice and is outside the trial gate.
+- The network check preserves its written result. HA speaker announcements were retired after testing. Apple Intercom remains a separate path for retained reminders.
+- A TV pairing repair restored control. An observed power cycle passed, with delayed state reporting. A separate accent fixture was unplugged after a recurrence and removed from active routines. Its companion plug remains independently controllable.
+- Verified a [Cherri and MCP authoring workflow](shortcuts-authoring.md) through a real ChatGPT connector compile, native file signing, and a separate native import test.
+
 ## Next work
 
 1. Maintain backup recovery keys and retain old keys needed for existing archives.
 2. Review Home scenes, automations, groups, and Shortcuts before changing bridge membership or accessory identities.
 3. Reconcile Home's rooms and exposed controls; verify ambiguous matches.
 4. Physically verify Bond light behavior and dimming before replacing existing smart bulbs.
-5. Replace routines incrementally and test each one before retiring its Alexa path.
+5. Complete the reversible Alexa-off trial, verify remaining device and account dependencies, and obtain approval before permanently retiring fallback paths.
 6. Review and import configuration and supporting tool code using the [import plan](import-plan.md).
 
 A requested routine is not a working routine until its actions and voice path have been tested.
