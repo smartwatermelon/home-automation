@@ -102,6 +102,24 @@ At 12:11 p.m. Pacific, the owner asked to pause light testing and run Cleaning L
 
 The owner visually confirmed the LIFX looked right after the change. The reported fallback to white may take about an hour. That timing is approximate, and recurrence after the change remains unverified.
 
+#### Christmas Tree accent LIFX Luna
+
+**December 19 status:** The Luna is unplugged after the bright-white recurrence. Accent sync is disabled, and both Cleaning scripts omit it. Christmas Tree still controls the separate Kasa plug. The configuration below records the prior Luna setup for recovery.
+
+The accent is a LIFX Luna matrix light, firmware 4.200 as read on December 18. HA integrates it over the local network as `light.living_room_christmas_tree_accent_light`. The tree's separate Kasa switch is `switch.living_room_christmas_tree`. Moving the Luna to the office for testing does not change its HA entity or its normal under-tree role.
+
+| Control | Current path |
+| --- | --- |
+| Apple Home and Siri | **Christmas Tree** sets **Toggle Christmas Lights** to On in House Controls. The HA script invokes `automation.christmas_tree`, which toggles the Kasa plug. |
+| Accent follows the plug | `automation.christmas_tree_accent_light_sync` runs `script.technicolor_christmas` when the plug turns On, and turns off the Luna when the plug turns Off. The Luna retains its own power supply. |
+| Color and brightness | `script.technicolor_christmas` uses `lifx.paint_theme` to paint the seven jewel tones at 40%, then starts `lifx.effect_morph` with the same palette and a five-second speed. The script completes after applying those settings. Morph continues on the fixture. |
+| Cleaning | Cleaning Lights and Cleaning Done leave the Luna alone while the Kasa plug is powered. |
+| Legacy Alexa | **Christmas Tree: Turned On** sends a mode and 30% brightness to the older accent target. The Luna passed the longer run and normal tree transition. The legacy routine is ready for a reversible disable, followed by one normal tree-cycle regression. |
+
+The owner's edited script rejected a space-separated `zones` list, and both of its palette actions still requested 100% for each color. The current version removes that write and the hourly repeat. Palette entries are hue, saturation, brightness, and Kelvin. Set brightness in both palette actions so the static colors and Morph use the same level. [HA Morph action](https://www.home-assistant.io/actions/lifx.effect_morph/)
+
+For a live check, read HA's LIFX integration diagnostics for the Luna and inspect `tile_colors` and the firmware `effect` field. The HA light card exposes one reported color. In this installation it showed zero brightness while the owner could see moving colors. The owner confirmed 40% looks right. The office run stayed at 40% on its 31 lit pixels through the 78-minute check. Back under the tree, the normal Apple Home scene turned both devices Off, then turned both On and resumed the 40% Morph. The [progress ledger](2026-12-17-migration-progress.md#december-18-observed-luna-run) has the exact run times and config hash.
+
 On resuming, executed the saved **Goodnight** and **Good Morning** scenes through HomeClaw ROMANO. Both advanced their HA script and automation timestamps. Ecobee reported Sleep at 59°F and then Home at 66°F. Both scene switches returned to Off. Restored the test lights and verified their original power and brightness. Resumed the Ecobee schedule and read back Home at 66°F. The office occupancy sensor still reported occupied, so a live vacant-office check remains pending.
 
 The enabled Alexa **Christmas Tree: Turned On** routine still sends a 30% mode-setting command to an older Alexa accessory. The current HA tree sync targets the LIFX accent directly. No change was made to Alexa. Home Assistant still reported Morph and saturated color during the check.
