@@ -25,7 +25,7 @@ The private connectivity runbook records deployment paths, connector registratio
 
 ## HomeKit exposure
 
-The installation has several Home Assistant HomeKit bridges organized partly by entity type, plus standalone media accessories. Some bridge filters are broader than the intended final Apple Home inventory. Changing bridge identities or filters can affect rooms, scenes, automations, and Shortcuts.
+The installation has several Home Assistant HomeKit bridges organized partly by entity type, plus standalone media accessories. [Milestone 1](milestone-1.md) narrowed exposure using explicit entity lists across the eight existing HomeKit entries. Keep duplicate players and unneeded telemetry in Home Assistant. Changing bridge identities or filters can affect rooms, scenes, automations, and Shortcuts.
 
 The desired end state is an intentional set of useful controls, with descriptive bridges and appropriate rooms. Avoid unnecessary maintenance switches, duplicate media controls, unused devices, and Alexa accessories unless a confirmed Home dependency requires one.
 

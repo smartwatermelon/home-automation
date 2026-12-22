@@ -2,6 +2,8 @@
 
 A public engineering record of a migration from Alexa to Home Assistant, Apple Home, and Siri. The running home remains the source of truth. This repository is not a complete configuration export, deployment system, or backup.
 
+**Milestone 1 · DONE · December 22, 2026** — [Apple Home bridge cleanup and acceptance results](docs/milestone-1.md)
+
 - [Architecture and integrations](docs/architecture.md)
 - [Migration status and change history](docs/migration-status.md)
 - [Routine requirements](docs/routines.md)
