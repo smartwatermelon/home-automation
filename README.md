@@ -4,6 +4,8 @@ A public engineering record of a migration from Alexa to Home Assistant, Apple H
 
 **Milestone 1 · DONE · December 22, 2026** — [Apple Home bridge cleanup and acceptance results](docs/milestone-1.md)
 
+**Milestone 2 · IN PROGRESS** — [iPad bridge results](docs/milestone-2.md) · [Next goal — command dispatch](docs/milestone-2-1.md)
+
 - [Architecture and integrations](docs/architecture.md)
 - [Migration status and change history](docs/migration-status.md)
 - [Routine requirements](docs/routines.md)

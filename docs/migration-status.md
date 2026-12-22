@@ -2,6 +2,10 @@
 
 This is a sanitized project log. Dates record observations and actions, not a guarantee that the system still has the same state.
 
+## Milestone 2.0 — Core feasibility passed · December 22, 2026
+
+Local Push delivered a test notification. Two locked-screen runs returned acknowledgements with no visible activity. A separate test echoed a unique notification body. See the [probe record](milestone-2.md) and [Milestone 2.1 plan](milestone-2-1.md). Audio and long-idle reliability remain unverified. Music Assistant still serves existing routines during migration.
+
 ## Milestone 1 — DONE · December 22, 2026
 
 The Apple Home inventory fell from 194 to 135 entries. The final scheduled lighting check passed on December 22. See the [acceptance record](milestone-1.md) for evidence, limits and rollback guidance. Permanent Alexa retirement remains open.
