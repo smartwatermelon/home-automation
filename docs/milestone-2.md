@@ -18,7 +18,7 @@ The iPad must remain usable for Apple Home, Siri, alarms and docked audio. Home 
 | --- | --- | ---: |
 | 0001 | Notification seen while Local Push was disabled. Delivery route inferred only. | — |
 | 0002 | Notification seen and Local Push counter increased to one. | — |
-| 0003 | Foreground setup test returned the fixed acknowledgement. | 537 ms |
+| 0003 | Foreground setup test returned the fixed acknowledgement. | 536 ms |
 | 0004 | Locked, screen off. Fixed acknowledgement, no visible activity. | 644 ms |
 | 0005 | Repeated locked test. Same result. | 655 ms |
 | 0006 | Exact echo of a unique body. Lock state unrecorded. | 638 ms |
