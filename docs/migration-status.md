@@ -2,6 +2,10 @@
 
 This is a sanitized project log. Dates record observations and actions, not a guarantee that the system still has the same state.
 
+## Milestone 1 — DONE · December 22, 2026
+
+The Apple Home inventory fell from 194 to 135 entries. The final scheduled lighting check passed on December 22. See the [acceptance record](milestone-1.md) for evidence, limits and rollback guidance. Permanent Alexa retirement remains open.
+
 ## December 2026
 
 - Inventoried Home Assistant integrations, HomeKit bridges, Apple Home accessories, Alexa routines, and IFTTT and media dependencies.
@@ -27,7 +31,7 @@ This is a sanitized project log. Dates record observations and actions, not a gu
 
 1. Maintain backup recovery keys and retain old keys needed for existing archives.
 2. Review Home scenes, automations, groups, and Shortcuts before changing bridge membership or accessory identities.
-3. Reconcile Home's rooms and exposed controls; verify ambiguous matches.
+3. Verify any remaining ambiguous room or accessory matches against the post-cleanup inventory.
 4. Physically verify Bond light behavior and dimming before replacing existing smart bulbs.
 5. Complete the reversible Alexa-off trial, verify remaining device and account dependencies, and obtain approval before permanently retiring fallback paths.
 6. Review and import configuration and supporting tool code using the [import plan](import-plan.md).
