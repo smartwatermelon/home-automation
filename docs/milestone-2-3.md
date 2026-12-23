@@ -1,6 +1,6 @@
 # Milestone 2.3 · Targeted Intercom
 
-**Accepted for three destinations on December 23, 2026.** A listener confirmed that each of three distinct phrases played in the intended area. Additional rooms require separate acceptance.
+**DONE · December 23, 2026.** All eight routes accepted. A listener confirmed placement for the first three. The other five were accepted on software evidence.
 
 ## Test record
 
@@ -20,7 +20,7 @@ Home Assistant recorded a claim and completion for each matching request. These 
 
 Five more routes are enabled. The two synced shortcuts have distinct notification title filters. All eight branches matched distinct single-room selections in the same home. A template simulation routed the original three to the first shortcut and the new five to the second. It rejected an excluded room, an unknown name and a whole-home request.
 
-After reading back the updated sender and gate, we sent one request per new route. Each request had one matching claim and completion in Home Assistant history. In test order, elapsed times were 3.56, 2.56, 2.43, 2.64 and 2.63 seconds. Listener confirmation of the five new destinations is pending. The original three were not replayed during this expansion.
+After reading back the updated sender and gate, we sent one request per new route. Each request had one matching claim and completion in Home Assistant history. In test order, elapsed times were 3.56, 2.56, 2.43, 2.64 and 2.63 seconds. The owner accepted these five without requiring another listening test. The original three were not replayed during this expansion.
 
 Keep the supported set at eight. Manage future phrases and automation callers in Home Assistant.
 
