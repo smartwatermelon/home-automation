@@ -1,6 +1,6 @@
 # Milestone 2.4 · House announcements
 
-**Deployed December 23, 2026.** Home Assistant manages spoken messages through the [eight existing Intercom routes](milestone-2-3.md). The iPad configuration is unchanged.
+**DONE · December 23, 2026.** Home Assistant manages spoken messages through the [eight existing Intercom routes](milestone-2-3.md). The iPad configuration is unchanged.
 
 ## Using House announcement
 
@@ -21,7 +21,9 @@ The callers start speech asynchronously so other routine actions can finish inde
 ## Delivery and verification
 
 - One announcement runs at a time. Concurrent calls are dropped. Away mode, iPad Focus or unavailable guard states suppress new sends. A missing or mismatched acknowledgment stops the sequence without replay.
-- Preview traversed eight distinct routes. Invalid destinations and blank text were rejected. A live single-room call returned a matching receipt and the player reported playing afterward. No live whole-home test or full routine execution was performed during deployment.
+- Preview traversed eight distinct routes. Invalid destinations and blank text were rejected. A live single-room call returned a matching receipt and the player reported playing afterward. Each of the five enabled callers passed a preview with its saved message and destination. Full routines were not triggered for testing.
+- One live Whole home request completed in 44.7 seconds. History showed eight distinct requests, each sent, claimed and completed once. The listener found the delay acceptable. Keep sequential delivery. Individual speaker placement was not rechecked during this run.
+- The calling client timed out while Home Assistant continued. Check the running script and receipt history before considering another send.
 - To verify a real run, compare each request's sent, claimed and completed states by token. Confirm audible placement separately. Avoid replaying a whole sequence after a partial result.
 
 ## Rollback
