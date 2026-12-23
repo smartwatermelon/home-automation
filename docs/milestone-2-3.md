@@ -16,6 +16,14 @@ The multi-room test used one request per destination. A silent simulation accept
 
 Home Assistant recorded a claim and completion for each matching request. These intervals measure software acknowledgments. Only the listener verified audio placement. One trial per room does not establish long-term reliability. Overnight recovery remains separate and WAN isolation was waived.
 
+## Expansion · December 23, 2026
+
+Five more routes are enabled. The two synced shortcuts have distinct notification title filters. All eight branches matched distinct single-room selections in the same home. A template simulation routed the original three to the first shortcut and the new five to the second. It rejected an excluded room, an unknown name and a whole-home request.
+
+After reading back the updated sender and gate, we sent one request per new route. Each request had one matching claim and completion in Home Assistant history. In test order, elapsed times were 3.56, 2.56, 2.43, 2.64 and 2.63 seconds. Listener confirmation of the five new destinations is pending. The original three were not replayed during this expansion.
+
+Keep the supported set at eight. Manage future phrases and automation callers in Home Assistant.
+
 ## Operation and rollback
 
 - Supply one allowed destination and a short, non-sensitive phrase of up to 180 characters. The passive notification carries a request token. The iPad claims it and receives the destination and phrase through the gate.
