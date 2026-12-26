@@ -10,6 +10,7 @@ A public engineering record of a migration from Alexa to Home Assistant, Apple H
 - [Migration status and change history](docs/migration-status.md)
 - [Routine requirements](docs/routines.md)
 - [Apple Shortcuts authoring and MCP workflow](docs/shortcuts-authoring.md)
+- [Smart home purchasing policy](docs/purchasing-policy.md)
 - [Public data and backup policy](docs/data-policy.md)
 - [Configuration and source import plan](docs/import-plan.md)
 
