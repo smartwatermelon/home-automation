@@ -39,5 +39,6 @@ The Apple Home inventory fell from 194 to 135 entries. The final scheduled light
 4. Physically verify Bond light behavior and dimming before replacing existing smart bulbs.
 5. Complete the reversible Alexa-off trial, verify remaining device and account dependencies, and obtain approval before permanently retiring fallback paths.
 6. Review and import configuration and supporting tool code using the [import plan](import-plan.md).
+7. **Deferred / low priority:** Investigate a Siri-accessible household command to play a sound on an individually selected Find My item (e.g., a pet collar AirTag), without requiring the owner's phone or personal Siri session. Evaluate native Siri support again, then a local HA-to-macOS Find My Accessibility bridge if needed (see historical AirTag support in [Beckon](https://github.com/danielyaa5/beckon)); the iPad Shortcuts bridge is another candidate only if a reliable action becomes available. Test Bluetooth coverage, locked-session operation, guest voice access, request confirmation/failure handling, and rate limiting; do not weaken device security or change anti-tracking protections. Find My item sharing is the interim manual alternative. No implementation or acceptance is claimed.
 
 A requested routine is not a working routine until its actions and voice path have been tested.
